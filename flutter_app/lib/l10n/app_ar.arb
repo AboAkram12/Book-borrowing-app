@@ -1,0 +1,13 @@
+{
+  "@@locale": "ar",
+
+  "welcome": "مرحباً",
+  "createAccount": "إنشاء حساب",
+  "login": "تسجيل الدخول",
+  "fullName": "الاسم الكامل",
+  "phoneNumber": "رقم الهاتف",
+  "password": "كلمة المرور",
+  "confirmPassword": "تأكيد كلمة المرور",
+  "fullNameRequired": "يرجى إدخال اسمك الكامل",
+  "fullNameTooShort": "الاسم قصير جداً"
+}

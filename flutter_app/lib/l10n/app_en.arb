@@ -1,0 +1,13 @@
+{
+  "@@locale": "en",
+
+  "welcome": "Welcome",
+  "createAccount": "Create Account",
+  "login": "Login",
+  "fullName": "Full Name",
+  "phoneNumber": "Phone Number",
+  "password": "Password",
+  "confirmPassword": "Confirm Password",
+  "fullNameRequired": "Please enter your full name",
+  "fullNameTooShort": "Name is too short"
+}
