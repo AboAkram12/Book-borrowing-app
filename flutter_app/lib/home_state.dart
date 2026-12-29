@@ -2,6 +2,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:my_app/book_details.dart';
 import 'package:my_app/home.dart';
+import 'package:my_app/login.dart';
 
 class HomeState extends State<Home>{
 
@@ -146,13 +147,91 @@ class HomeState extends State<Home>{
 
     return Scaffold(
 
-      
+      drawer: Drawer(
+
+        child: Column(
+
+          children: [
+
+            DrawerHeader(
+
+              decoration: BoxDecoration(
+
+                color: Color(0xFFDCCBFA),
+              ),
+
+              child: Center(
+
+                child: Icon(
+
+                  Icons.account_circle,
+                  size: 75,
+                  color: Color(0xFF1C134C),
+               ),
+             ),
+            ),
+
+            ListTile(
+
+              leading: Icon(
+
+                Icons.logout,
+                color: Color(0xFF1C134C),
+              ),
+
+              title: Text(
+
+                "Log Out",
+                style: TextStyle(
+
+                  color: Color(0xFF1C134C),
+                  fontSize: 17,
+                ),
+              ),
+
+              onTap: () {
+
+                Navigator.pushAndRemoveUntil(
+
+                  context,
+                  MaterialPageRoute(
+                      
+                    builder: (context) => Login(),
+                  ),
+
+                  (route) => false,
+                );
+                
+              },
+            ),
+
+          ],
+        ),
+      ),
 
       
 
       appBar: AppBar(
         
-        leading: Icon(Icons.account_circle , size: 34, color: Color(0xFF1C134C),),
+        leading: Builder(
+          
+          builder: (context) => IconButton(
+            
+            icon: Icon(
+              
+              Icons.account_circle,
+              size: 34,
+              color: Color(0xFF1C134C),
+            ),
+
+            onPressed: () {
+              
+              Scaffold.of(context).openDrawer();
+            },
+            )
+          ),
+        
+        
         title:
       
 

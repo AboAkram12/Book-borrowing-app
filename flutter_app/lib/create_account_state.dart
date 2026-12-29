@@ -1,5 +1,6 @@
 
 import 'package:material_ui/material_ui.dart';
+import 'package:my_app/home.dart';
 import 'package:my_app/l10n/app_localizations.dart';
 import 'package:my_app/create_account.dart';
 import 'login.dart';
@@ -471,7 +472,18 @@ class CreateAccountState extends State<CreateAccount> {
                                   
                                   onPressed: () {
                                     
-                                    if (formState.currentState!.validate()) {}
+                                    if (formState.currentState!.validate()) {
+
+                                      Navigator.pushReplacement(
+                                        
+                                        context,
+                                        MaterialPageRoute(
+                                          
+                                          builder: (context) => Home()
+                                          ),
+                                        
+                                        );
+                                    }
                                   },
 
                                   child: Text(
